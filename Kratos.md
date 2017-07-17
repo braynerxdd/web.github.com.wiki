@@ -1,6 +1,0 @@
-
-
-BIENVENIDOS AL NUEVO SERVIDOR  
-
-
--MU KraTos- 
